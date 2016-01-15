@@ -8,7 +8,7 @@ Plantilla para los distintos filtros tanto del header como del index, los nuevos
 
 Además filtra la información del header para obtener 
 los campos relevantes de estos y facilitar así su acceso y procesamiento, esto campos son los siguientes:
-    - Server
-    - Response code
-    - Content-type
-    - WWW-Authenticate
+  - Server
+  - Response code
+  - Content-type
+  - WWW-Authenticate
