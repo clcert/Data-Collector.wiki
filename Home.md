@@ -31,6 +31,18 @@ optional arguments:
   --zmap_log            Parse Zmap log
   --juniper             Filter the machine with juniper backdoor
 ```
+##Instalación
+MetaData Collector usa `python 2.7` y los siguientes paquetes externos:
+* netaddr
+* ipwhois
+* dnspython
+* pyopenssl
+
+Para automatizar la instalación de las dependencias se cuenta con un `requirements.txt`
+```sh
+pip install -r requirements.txt
+```
+
 
 ## Avisos
 La ejecución de los siguientes procedimietos demora varios minutos:
