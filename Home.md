@@ -37,10 +37,4 @@ La ejecución de los siguientes procedimietos demora varios minutos:
   - whois
   - reverse_dns
   - validate_cert
-    
-## Documentación
-La documentación de cada paquete se encuentra en su interior en formato de un readme
-
-## Agregar nuevos script
-Para agregar nuevas opciones al script principal se debe modificar el archivo 
 
